@@ -1,0 +1,194 @@
+<!doctype html>
+<html lang="en" data-bs-theme="dark">
+
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Mi blog</title>
+	<!-- Bootstrap -->
+	<link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.1/dist/css/bootstrap.min.css" rel="stylesheet">
+	<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css">
+	<!-- Evita el parpadeo blanco al cargar la página -->
+	<script>
+		const savedTheme = localStorage.getItem('theme') || 'light';
+		document.documentElement.setAttribute('data-bs-theme', savedTheme);
+	</script>
+</head>
+
+<body>
+
+	<!-- BARRA DE TÍTULO DEL BLOG -->
+	<div class="py-5 my-5 text-center bg-body-tertiary rounded-3 shadow-sm border">
+		<div class="container py-3 max-w-xl">
+			<!-- Título Principal-->
+			<h1 class="display-4 fw-bold text-body-emphasis mb-3 tracking-tight">
+				¡Bienvenidos a mi Blog!
+			</h1>
+
+			<!-- Subtítulo -->
+			<p class="lead text-muted fs-5 mb-0 mx-auto">
+				Un espacio dedicado a descubrir los hechos, personajes y culturas que marcaron la historia.
+			</p>
+		</div>
+	</div>
+
+    <!-- Navegación básica -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark mb-5 shadow-sm">
+        <div class="container">
+            <a class="btn btn-outline-light btn-sm" href="index.html">← Volver al inicio</a>
+
+   			<!-- 3. Derecho: Botón Theme (claro-light y oscuro-dark) -->
+			<div class="d-flex align-items-center">
+				<button
+					class="btn btn-sm d-inline-flex align-items-center gap-2 border shadow-none px-3 py-2 fw-semibold fs-7"
+					id="btn-toggle" style="background-color: light-dark(var(--bs-white), var(--bs-pewter-800));
+						 color: light-dark(var(--bs-pewter-700), var(--bs-pewter-200));
+						 border-color: light-dark(var(--bs-gray-300), var(--bs-gray-700)) !important;">
+					<i id="btn-icon" class="bi bi-moon-fill"></i>
+					<span id="btn-text" class="d-none d-sm-inline">Modo Oscuro</span>
+				</button>
+			</div>
+        </div>
+    </nav>
+
+      <!-- Contenedor Principal -->
+      <main class="container mb-5">
+        <div class="row g-5">
+
+          <!-- Columna Principal: Contenido ampliado de la publicación -->
+          <div class="col-lg-8">
+            <article class="bg-body rounded-3 shadow-sm overflow-hidden border">
+
+              <!-- Imagen de cabecera -->
+              <img src="images/chavin.jpeg" class="img-fluid w-100 object-fit-cover" style="max-height: 400px;" alt="Banner de la publicación">
+
+              <div class="p-4 p-md-5">
+                <!-- Título Principal -->
+                <h1 class="display-5 fw-bold text-body-emphasis mb-3">Chavín de Huántar: El misterio bajo la piedra en los Andes</h1>
+
+                <!-- Metadatos del Post -->
+                <div class="d-flex align-items-center gap-2 mb-4 text-muted fs-6">
+                  <span>Por <strong>Steven Aranda</strong></span>
+                  <span>•</span>
+                  <time datetime="2026-11-10">Publicado el 26 de noviembre de 2026</time>
+                  <span>•</span>
+                  <span class="badge bg-primary-subtle text-primary-emphasis px-2.5 py-1">Historia del Perú</span>
+                </div>
+
+                <!-- Contenido Ampliado (Cuerpo del Post) -->
+                <div class="lead text-body-secondary mb-4">
+                  Imagina caminar por un laberinto subterráneo en total oscuridad, mientras el rugido del agua corre debajo de tus pies y un haz de luz ilumina de golpe una escultura de más de cuatro metros con colmillos de jaguar. Así era entrar al corazón de Chavín de Huántar hace más de 3,000 años.
+                </div>
+
+                <p>
+                  Ubicado en el callejón de Conchucos, en nuestra región de Áncash, Chavín no conquistó pueblos con ejércitos ni guerras, sino con el poder del conocimiento, la arquitectura y la religión. Peregrinos de la costa, la sierra y la selva viajaban cientos de kilómetros hasta este centro ceremonial para consultar a sus sacerdotes, quienes predecían las lluvias y las cosechas observando los astros.
+                </p>
+
+                <h3 class="mt-4 mb-3 text-body-emphasis">Ingeniería acústica y el Lanzón Monolítico</h3>
+                <p>
+                  Lo más impresionante de Chavín es su red de galerías internas y canales hidráulicos. Los arquitectos diseñaron conductos de agua y aire que, al pasar por debajo de los templos, producían un sonido grave parecido al rugido de un jaguar, creando una experiencia sensorial inolvidable para los visitantes. En el cruce de estas galerías se alza el <strong>Lanzón Monolítico</strong>, una deidad tallada en granito que representa la unión del mundo terrenal, el cielo y el inframundo.
+                </p>
+
+                <blockquote class="blockquote border-start border-4 border-primary ps-3 my-4 text-muted italic">
+                  "Chavín fue el primer gran horizonte cultural que integró los Andes, demostrando que la ciencia, el arte y la ingeniería podían unir a todo un territorio."
+                </blockquote>
+
+                <p>
+                  Además de su arquitectura, nos dejaron joyas líticas como las <strong>Cabezas Clavas</strong> que vigilaban los muros exteriores del templo y la <strong>Estela Raimondi</strong>. Conocer este legado desde Huaraz nos recuerda la enorme capacidad creativa de nuestros antepasados. ¡En la próxima publicación viajaremos hacia el sur para descubrir los secretos del Imperio Inca!
+                </p>
+
+                <!-- Acciones/Compartir al final del post -->
+                <div class="border-top mt-5 pt-4 d-flex justify-content-between align-items-center">
+                  <a href="#" class="btn-solid theme-primary"><i class="bi bi-cloud-snow"></i> Comentarios (0)</a>
+                  <button class="btn btn-link text-decoration-none text-muted p-0" onclick="alert('Enlace copiado')">
+    				<i class="bi bi-share"></i> Compartir
+    			  </button>
+                </div>
+
+              </div>
+            </article>
+          </div>
+
+          <!-- Sección informació del autor -->
+          <div class="col-lg-4">
+            <aside class="sticky-top" style="top: 2rem;">
+
+              <!-- Widget Sobre Mí -->
+              <div class="p-4 mb-4 bg-body rounded-3 shadow-sm border">
+                <h4 class="fw-bold text-body-emphasis mb-3">Sobre el autor</h4>
+                <p class="text-body-secondary mb-0">Soy <strong>Steven Aranda</strong>, estudiante de 2do de Secundaria en Huaraz. Aquí comparto los capítulos más fascinantes de nuestra historia y cultura.</p>
+              </div>
+
+              <!-- Widget Publicaciones Recientes -->
+              <div class="p-4 bg-body rounded-3 shadow-sm border">
+                <h4 class="fw-bold text-body-emphasis mb-3">Otras notas</h4>
+                <ul class="list-unstyled mb-0 d-grid gap-3">
+                  <li>
+                    <a href="#" class="d-flex flex-column gap-1 text-decoration-none">
+                      <span class="fw-semibold text-body-emphasis lh-sm">El Qhapaq Ñan: La red vial que conectó el Tahuantinsuyo</span>
+                      <small class="text-muted">Historia Incaica</small>
+                    </a>
+                  </li>
+                  <li>
+                    <a href="#" class="d-flex flex-column gap-1 text-decoration-none">
+                      <span class="fw-semibold text-body-emphasis lh-sm">Los Chasquis: Los mensajeros más veloces de América</span>
+                      <small class="text-muted">Curiosidades Históricas</small>
+                    </a>
+                  </li>
+                </ul>
+              </div>
+
+            </aside>
+          </div>
+
+        </div>
+      </main>
+
+      <!-- Footer -->
+      <footer class="bg-dark text-white-50 text-center py-4 border-top border-secondary">
+        <div class="container">
+          <small>&copy; 2026 Mi Blog de Historia. Diseñado por Steven Aranda.</small>
+        </div>
+      </footer>
+
+      <!-- SCRIPT PARA CONTROL DE THEME (Light y Dark. NO BORRAR! -->
+	<script>
+		const htmlElement = document.documentElement;
+		const btnIcon = document.getElementById('btn-icon');
+		const btnText = document.getElementById('btn-text');
+		const btnToggle = document.getElementById('btn-toggle');
+
+		// Función para actualizar el icono y el texto del botón theme
+		function updateButton(theme) {
+			if (theme === 'dark') {
+				btnIcon.className = 'bi bi-sun-fill'; // Icono de Sol
+				btnText.textContent = 'Modo Claro';
+			} else {
+				btnIcon.className = 'bi bi-moon-fill'; // Icono de Luna
+				btnText.textContent = 'Modo Oscuro';
+			}
+		}
+
+		// Configurar el botón al cargar la página según el tema guardado
+		const initialTheme = htmlElement.getAttribute('data-bs-theme');
+		updateButton(initialTheme);
+
+		// Evento de clic para alternar
+		btnToggle.addEventListener('click', () => {
+			const currentTheme = htmlElement.getAttribute('data-bs-theme');
+			const newTheme = currentTheme === 'dark' ? 'light' : 'dark';
+
+			// Aplicar el nuevo tema y guardar en localStorage
+			htmlElement.setAttribute('data-bs-theme', newTheme);
+			localStorage.setItem('theme', newTheme);
+
+			// Actualizar interfaz del botón
+			updateButton(newTheme);
+		});
+	</script>
+
+      <!-- Scripts de Bootstrap -->
+      <script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.1/dist/js/bootstrap.bundle.min.js"> </script>
+
+</body>
+</html>
